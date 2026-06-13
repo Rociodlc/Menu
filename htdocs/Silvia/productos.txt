@@ -1,0 +1,1 @@
+[{"codigo":"3232","nombre":"sdsd","existencia":"3323","precio":"3223"}]

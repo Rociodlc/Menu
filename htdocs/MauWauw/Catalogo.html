@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas Just Home Collection</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            color: #d82c2c;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.2em;
+        }
+        
+        .productos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        
+        .producto {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        
+        .producto:hover {
+            transform: translateY(-5px);
+        }
+        
+        .producto-imagen {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .producto-info {
+            padding: 20px;
+        }
+        
+        .marca {
+            color: #555;
+            font-weight: bold;
+            margin-bottom: 5px;
+            font-size: 0.9em;
+        }
+        
+        .nombre-producto {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+            color: #222;
+            min-height: 50px;
+        }
+        
+        .precio-container {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .precio-oferta {
+            color: #d82c2c;
+            font-size: 1.6em;
+            font-weight: bold;
+        }
+        
+        .etiqueta-oferta {
+            background-color: #d82c2c;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            margin-left: 10px;
+            font-weight: bold;
+        }
+        
+        .precio-normal {
+            color: #777;
+            text-decoration: line-through;
+            font-size: 1.1em;
+        }
+        
+        .titulo-seccion {
+            color: #d82c2c;
+            text-align: center;
+            margin: 30px 0;
+            font-size: 1.8em;
+            grid-column: 1 / -1;
+        }
+        
+        @media (max-width: 900px) {
+            .productos-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .productos-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Precio aún más bajo</h1>
+    
+    <div class="productos-grid">
+        <!-- Producto 1 -->
+        <div class="producto">
+            <img src="pergola.jpg" alt="Pérgola con Tela Retráctil 3x4m" class="producto-imagen">
+            <div class="producto-info">
+                <div class="marca">Just Home Collection</div>
+                <h2 class="nombre-producto">Pérgola con Tela Retráctil 3x4m</h2>
+                <div class="precio-container">
+                    <span class="precio-oferta">$7,999</span>
+                    <span class="etiqueta-oferta">Precio Aún Más Bajo</span>
+                </div>
+                <div class="precio-normal">$9,999 Precio Normal</div>
+            </div>
+        </div>
+        
+        <!-- Producto 2 -->
+        <div class="producto">
+            <img src="sala.jpg" alt="Sala de Exterior Andalucía 5 Personas" class="producto-imagen">
+            <div class="producto-info">
+                <div class="marca">Just Home Collection</div>
+                <h2 class="nombre-producto">Sala de Exterior Andalucía 5 Personas</h2>
+                <div class="precio-container">
+                    <span class="precio-oferta">$24,999</span>
+                    <span class="etiqueta-oferta">Precio Aún Más Bajo</span>
+                </div>
+                <div class="precio-normal">$33,999 Precio Normal</div>
+            </div>
+        </div>
+        
+        <!-- Producto 3 -->
+        <div class="producto">
+            <img src="reposera.jpg" alt="Reposera Mad Ropes con Posición" class="producto-imagen">
+            <div class="producto-info">
+                <div class="marca">Just Home Collection</div>
+                <h2 class="nombre-producto">Reposera Mad Ropes con Posición</h2>
+                <div class="precio-container">
+                    <span class="precio-oferta">$4,399</span>
+                    <span class="etiqueta-oferta">Precio Aún Más Bajo</span>
+                </div>
+                <div class="precio-normal">$6,299 Precio Normal</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

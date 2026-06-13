@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El planeta Júpiter</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #2980b9;
+            margin-top: 0;
+        }
+        .contenedor {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+            align-items: flex-start;
+        }
+        .imagen-container {
+            flex: 1;
+        }
+        .datos-container {
+            flex: 1;
+        }
+        .imagen-jupiter {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .datos {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+            height: 100%;
+        }
+        .dato-item {
+            margin-bottom: 8px;
+        }
+        .dato-label {
+            font-weight: bold;
+            display: inline-block;
+            width: 180px;
+        }
+        @media (max-width: 600px) {
+            .contenedor {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>El planeta Júpiter</h1>
+    
+    <div class="contenedor">
+        <div class="imagen-container">
+            <h2>Imagen</h2>
+            <img src="jupiter.png" alt="Imagen del planeta Júpiter" class="imagen-jupiter">
+        </div>
+        
+        <div class="datos-container">
+            <h2>Datos</h2>
+            <div class="datos">
+                <div class="dato-item">
+                    <span class="dato-label">Distancia desde el Sol:</span>
+                    <span>778,5 millones km</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-label">Radio:</span>
+                    <span>69.911 km</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-label">Gravedad:</span>
+                    <span>24,79 m/s²</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-label">Masa:</span>
+                    <span>1,898 × 10<sup>27</sup> kg</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-label">Superficie:</span>
+                    <span>61,42 miles de millones km²</span>
+                </div>
+                <div class="dato-item">
+                    <span class="dato-label">Duración del día:</span>
+                    <span>0d 9h 56m</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
